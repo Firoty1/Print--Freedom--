@@ -12,6 +12,8 @@ func _process(_delta):
 	if Input.is_action_just_pressed("restart"):
 		get_tree().reload_current_scene()
 
+func FinishPuzzle():
+	pass
 
 func _on_hint_button_pressed():
 	$CanvasLayer/HintText.text = Hints[Level]

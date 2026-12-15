@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cq1edece400s3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bfjuw"]
+albedo_color = Color(0.40832946, 0.40832946, 0.40832946, 1)
+roughness = 0.0
+
+[node name="Elevator" type="Node3D" unique_id=813516254]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=411776526]
+size = Vector3(10, 10, 1)
+material = SubResource("StandardMaterial3D_bfjuw")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1617652537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.071, 1.55)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1981605719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.8106482)
+light_energy = 2.0
+omni_range = 37.035
+omni_attenuation = 0.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=360815462]
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer" unique_id=743807008]
+offset_left = 212.0
+offset_top = 92.0
+offset_right = 252.0
+offset_bottom = 132.0
+columns = 5
