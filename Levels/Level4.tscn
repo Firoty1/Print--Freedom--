@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://bnm22lfbgktmd"]
+
+[ext_resource type="Script" uid="uid://i0puq3dd74fc" path="res://level_template.gd" id="1_qgpl5"]
+[ext_resource type="ArrayMesh" uid="uid://b7tcmarhg8g16" path="res://Tile_Plane.res" id="2_vgbee"]
+[ext_resource type="PlaneMesh" uid="uid://dgeex7y546ocx" path="res://EndTile.tres" id="3_lfbxl"]
+[ext_resource type="ArrayMesh" uid="uid://cp7m6yd8wo2yt" path="res://Printer_Cube_001.res" id="4_v72e1"]
+[ext_resource type="BoxMesh" uid="uid://bisap67humhr7" path="res://TempChair.tres" id="5_so18s"]
+[ext_resource type="BoxMesh" uid="uid://uvrrsamygj7y" path="res://Desktemp.tres" id="6_hg5yk"]
+[ext_resource type="Script" uid="uid://cy6qdptunjssr" path="res://object_map.gd" id="7_jld50"]
+
+[sub_resource type="MeshLibrary" id="MeshLibrary_sgvyl"]
+item/0/name = ""
+item/0/mesh = ExtResource("2_vgbee")
+item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/0/mesh_cast_shadow = 1
+item/0/shapes = []
+item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/0/navigation_layers = 1
+item/1/name = ""
+item/1/mesh = ExtResource("3_lfbxl")
+item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/1/mesh_cast_shadow = 1
+item/1/shapes = []
+item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/1/navigation_layers = 1
+
+[sub_resource type="MeshLibrary" id="MeshLibrary_qr4i2"]
+item/0/name = ""
+item/0/mesh = ExtResource("4_v72e1")
+item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/0/mesh_cast_shadow = 1
+item/0/shapes = []
+item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/0/navigation_layers = 1
+item/1/name = ""
+item/1/mesh = ExtResource("5_so18s")
+item/1/mesh_transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 0.775, 0, -0.575, 0)
+item/1/mesh_cast_shadow = 1
+item/1/shapes = []
+item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/1/navigation_layers = 1
+item/2/name = ""
+item/2/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/2/mesh_cast_shadow = 1
+item/2/shapes = []
+item/2/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/2/navigation_layers = 1
+item/3/name = ""
+item/3/mesh = ExtResource("6_hg5yk")
+item/3/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.015, 0)
+item/3/mesh_cast_shadow = 1
+item/3/shapes = []
+item/3/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/3/navigation_layers = 1
+
+[node name="LevelTemplate" type="Node3D" unique_id=407626196]
+script = ExtResource("1_qgpl5")
+Level = "4"
+
+[node name="GridMap" type="GridMap" parent="." unique_id=404025828]
+mesh_library = SubResource("MeshLibrary_sgvyl")
+cell_size = Vector3(1.5, 0.001, 1.5)
+data = {
+"cells": PackedInt32Array(0, 65535, 0, 0, 0, 1441793, 65535, 0, 0, 65535, 65535, 0, 65535, 65534, 0, 0, 65534, 1441792, 1, 65534, 0, 1, 65535, 0, 1, 0, 0, 65534, 0, 0, 65534, 65535, 0, 65534, 65534, 0, 65535, 65533, 0, 0, 65533, 0, 1, 65533, 0, 2, 65535, 0, 2, 0, 0, 2, 65533, 0, 2, 65534, 0, 65534, 65533, 1441792, 65534, 65532, 1441792, 65535, 65532, 1441792, 0, 65532, 1441792, 1, 65532, 1441792, 2, 65532, 1441792)
+}
+
+[node name="ObjectMap" type="GridMap" parent="." unique_id=1970327583]
+mesh_library = SubResource("MeshLibrary_qr4i2")
+cell_size = Vector3(1.5, 2.97, 1.5)
+data = {
+"cells": PackedInt32Array(65534, 65535, 1441793, 0, 65535, 1441793, 2, 65535, 1441793, 65533, 2, 1441794, 65534, 2, 1441794, 65535, 2, 1441794, 0, 2, 1441794, 1, 2, 1441794, 2, 2, 1441794, 3, 2, 1441794, 3, 1, 1441794, 3, 0, 1441794, 3, 65535, 1441794, 3, 65534, 1441794, 3, 65533, 1441794, 3, 65532, 1441794, 3, 65531, 1441794, 2, 65531, 1441794, 1, 65531, 1441794, 0, 65531, 1441794, 65535, 65531, 1441794, 65534, 65531, 1441794, 65533, 65531, 1441794, 65533, 65532, 1441794, 65533, 65533, 1441794, 65533, 65534, 1441794, 65533, 65535, 1441794, 65533, 0, 1441794, 65533, 1, 1441794, 1, 0, 1441793, 65535, 0, 1441793, 65535, 65534, 1441793, 1, 65534, 1441793, 0, 65533, 1441793, 2, 65533, 1441793, 65534, 65533, 1441793, 65534, 1, 1441794, 65535, 1, 1441794, 0, 1, 1441794, 1, 1, 1441794, 2, 1, 1441794, 0, 65532, 1441792)
+}
+script = ExtResource("7_jld50")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1217878608]
+transform = Transform3D(-1, -6.094811e-08, 6.267432e-08, 0, 0.7169106, 0.69716513, -8.742278e-08, 0.69716513, -0.7169106, 0.6, 6.199, -7.915)
+projection = 1
+size = 10.0
+
+[node name="TempLight" type="AreaLight3D" parent="." unique_id=1115278092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 25.323807)
+light_energy = 4.0
+area_range = 50.0
+area_attenuation = 0.0
+area_size = Vector2(50, 50)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2114735953]
+
+[node name="HintButton" type="Button" parent="CanvasLayer" unique_id=245437768]
+offset_left = 1083.0
+offset_top = 20.0
+offset_right = 1124.0
+offset_bottom = 51.0
+text = "Hint"
+
+[node name="HintText" type="Label" parent="CanvasLayer" unique_id=1417358227]
+offset_left = 1002.0
+offset_top = 56.0
+offset_right = 1148.0
+offset_bottom = 105.0
+autowrap_mode = 3
+
+[node name="Panel" type="Panel" parent="CanvasLayer" unique_id=2059363238]
+visible = false
+offset_left = 455.0
+offset_top = 211.0
+offset_right = 738.0
+offset_bottom = 417.0
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel" unique_id=38637825]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 29.0
+offset_right = 237.0
+offset_bottom = 52.0
+text = "Level template escaped!"
+
+[node name="Elevator" type="Button" parent="CanvasLayer/Panel" unique_id=1867501776]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.5
+offset_top = -26.0
+offset_right = 49.5
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Level Select"
+
+[node name="Next level" type="Button" parent="CanvasLayer/Panel" unique_id=573332567]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.5
+offset_top = 14.0
+offset_right = 42.5
+offset_bottom = 45.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Next level"
+
+[node name="Main menu" type="Button" parent="CanvasLayer/Panel" unique_id=1067699926]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -47.5
+offset_top = 53.0
+offset_right = 48.5
+offset_bottom = 84.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Main Menu"
+
+[connection signal="pressed" from="CanvasLayer/HintButton" to="." method="_on_hint_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Elevator" to="." method="_on_elevator_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Next level" to="." method="_on_next_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Main menu" to="." method="_on_main_menu_pressed"]

@@ -1,22 +1,23 @@
-[gd_scene format=3 uid="uid://bi4i1vnksavca"]
+[gd_scene format=3 uid="uid://bh1s1hr00ne5v"]
 
-[ext_resource type="Script" uid="uid://i0puq3dd74fc" path="res://level_template.gd" id="1_a617u"]
-[ext_resource type="ArrayMesh" uid="uid://b7tcmarhg8g16" path="res://Tile_Plane.res" id="1_yqaxe"]
-[ext_resource type="PlaneMesh" uid="uid://dgeex7y546ocx" path="res://EndTile.tres" id="2_626v6"]
-[ext_resource type="ArrayMesh" uid="uid://cp7m6yd8wo2yt" path="res://Printer_Cube_001.res" id="2_x24lp"]
-[ext_resource type="BoxMesh" uid="uid://bisap67humhr7" path="res://TempChair.tres" id="3_smkg2"]
-[ext_resource type="Script" uid="uid://cy6qdptunjssr" path="res://object_map.gd" id="3_x24lp"]
+[ext_resource type="Script" uid="uid://i0puq3dd74fc" path="res://level_template.gd" id="1_ageof"]
+[ext_resource type="ArrayMesh" uid="uid://b7tcmarhg8g16" path="res://Tile_Plane.res" id="2_emr7g"]
+[ext_resource type="PlaneMesh" uid="uid://dgeex7y546ocx" path="res://EndTile.tres" id="3_l7ouy"]
+[ext_resource type="ArrayMesh" uid="uid://cp7m6yd8wo2yt" path="res://Printer_Cube_001.res" id="4_s35pp"]
+[ext_resource type="BoxMesh" uid="uid://bisap67humhr7" path="res://TempChair.tres" id="5_mu778"]
+[ext_resource type="BoxMesh" uid="uid://uvrrsamygj7y" path="res://Desktemp.tres" id="6_uuuni"]
+[ext_resource type="Script" uid="uid://cy6qdptunjssr" path="res://object_map.gd" id="7_vrj02"]
 
 [sub_resource type="MeshLibrary" id="MeshLibrary_sgvyl"]
 item/0/name = ""
-item/0/mesh = ExtResource("1_yqaxe")
+item/0/mesh = ExtResource("2_emr7g")
 item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 item/0/mesh_cast_shadow = 1
 item/0/shapes = []
 item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 item/0/navigation_layers = 1
 item/1/name = ""
-item/1/mesh = ExtResource("2_626v6")
+item/1/mesh = ExtResource("3_l7ouy")
 item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 item/1/mesh_cast_shadow = 1
 item/1/shapes = []
@@ -25,41 +26,54 @@ item/1/navigation_layers = 1
 
 [sub_resource type="MeshLibrary" id="MeshLibrary_qr4i2"]
 item/0/name = ""
-item/0/mesh = ExtResource("2_x24lp")
+item/0/mesh = ExtResource("4_s35pp")
 item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 item/0/mesh_cast_shadow = 1
 item/0/shapes = []
 item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 item/0/navigation_layers = 1
 item/1/name = ""
-item/1/mesh = ExtResource("3_smkg2")
-item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/1/mesh = ExtResource("5_mu778")
+item/1/mesh_transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 0.775, 0, -0.575, 0)
 item/1/mesh_cast_shadow = 1
 item/1/shapes = []
 item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 item/1/navigation_layers = 1
+item/2/name = ""
+item/2/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/2/mesh_cast_shadow = 1
+item/2/shapes = []
+item/2/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/2/navigation_layers = 1
+item/3/name = ""
+item/3/mesh = ExtResource("6_uuuni")
+item/3/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.015, 0)
+item/3/mesh_cast_shadow = 1
+item/3/shapes = []
+item/3/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+item/3/navigation_layers = 1
 
 [node name="LevelTemplate" type="Node3D" unique_id=407626196]
-script = ExtResource("1_a617u")
-Level = "Template"
+script = ExtResource("1_ageof")
+Level = "8"
 
 [node name="GridMap" type="GridMap" parent="." unique_id=404025828]
 mesh_library = SubResource("MeshLibrary_sgvyl")
 cell_size = Vector3(1.5, 0.001, 1.5)
 data = {
-"cells": PackedInt32Array(0, 65535, 0, 0, 0, 0, 65535, 0, 0, 65535, 65535, 0, 65535, 65534, 0, 0, 65534, 1, 1, 65534, 0, 1, 65535, 0, 1, 0, 0, 0, 1, 0, 65535, 1, 0, 65534, 0, 0, 65534, 65535, 0, 1, 1, 0, 65534, 65534, 0, 65533, 65535, 0, 65533, 0, 0, 65533, 1, 0, 65534, 1, 0, 65533, 65534, 0, 65533, 65533, 0, 65534, 65533, 0, 65535, 65533, 0, 0, 65533, 0, 1, 65533, 0, 2, 1, 0, 3, 1, 0, 3, 0, 0, 3, 65535, 0, 2, 65535, 0, 2, 0, 0, 3, 65534, 0, 3, 65533, 0, 2, 65533, 0, 2, 65534, 0, 3, 2, 0, 3, 3, 0, 2, 3, 0, 2, 2, 0, 1, 2, 0, 0, 2, 0, 65535, 2, 0, 65534, 3, 0, 65534, 2, 0, 65533, 2, 0, 65533, 3, 0, 65535, 3, 0, 1, 3, 0, 0, 3, 0)
+"cells": PackedInt32Array(0, 65535, 0, 0, 0, 0, 65535, 65535, 0, 65535, 65534, 0, 0, 65534, 1441792, 1, 65534, 1441793, 1, 65535, 0, 65534, 65534, 0, 65535, 65533, 0, 0, 65533, 0, 1, 65533, 0, 0, 65532, 1441792)
 }
 
 [node name="ObjectMap" type="GridMap" parent="." unique_id=1970327583]
 mesh_library = SubResource("MeshLibrary_qr4i2")
 cell_size = Vector3(1.5, 2.97, 1.5)
 data = {
-"cells": PackedInt32Array(1, 65535, 0, 65535, 1, 1, 65534, 65535, 1)
+"cells": PackedInt32Array(65535, 65535, 1441792, 0, 65534, 1441793, 0, 65533, 1441793, 65535, 65534, 1441793, 0, 65535, 1441793, 1, 0, 1441794, 1, 1, 1441794, 0, 1, 1441794, 0, 2, 1441794, 65535, 1, 1441794, 65535, 0, 1441794, 65534, 0, 1441794, 65534, 65535, 1441794, 65533, 65535, 1441794, 65533, 65534, 1441794, 65533, 65533, 1441794, 65534, 65533, 1441794, 65534, 65532, 1441794, 65535, 65532, 1441794, 65535, 65531, 1441794, 0, 65531, 1441794, 1, 65531, 1441794, 1, 65532, 1441794, 2, 65532, 1441794, 2, 65533, 1441794, 2, 65534, 1441794, 2, 65535, 1441794, 2, 0, 1441794)
 }
-script = ExtResource("3_x24lp")
+script = ExtResource("7_vrj02")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1217878608]
-transform = Transform3D(-1, 4.371139e-08, -7.5710346e-08, 0, 0.8660254, 0.5, 8.742278e-08, 0.5, -0.8660254, 0.45781803, 3.2840598, -2.8551483)
+transform = Transform3D(-1, -6.094811e-08, 6.267432e-08, 0, 0.7169106, 0.69716513, -8.742278e-08, 0.69716513, -0.7169106, 0, 6.199, -5.78)
 projection = 1
 size = 10.0
 
@@ -102,6 +116,7 @@ offset_bottom = 52.0
 text = "Level template escaped!"
 
 [node name="Elevator" type="Button" parent="CanvasLayer/Panel" unique_id=1867501776]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -132,6 +147,7 @@ grow_vertical = 2
 text = "Next level"
 
 [node name="Main menu" type="Button" parent="CanvasLayer/Panel" unique_id=1067699926]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -149,3 +165,4 @@ text = "Main Menu"
 [connection signal="pressed" from="CanvasLayer/HintButton" to="." method="_on_hint_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Panel/Elevator" to="." method="_on_elevator_pressed"]
 [connection signal="pressed" from="CanvasLayer/Panel/Next level" to="." method="_on_next_level_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Main menu" to="." method="_on_main_menu_pressed"]
