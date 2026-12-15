@@ -13,7 +13,7 @@ func _process(_delta):
 		get_tree().reload_current_scene()
 
 func FinishPuzzle():
-	pass
+	$CanvasLayer/Panel.visible = true
 
 func _on_hint_button_pressed():
 	$CanvasLayer/HintText.text = Hints[Level]
@@ -38,3 +38,11 @@ func getHints(path):
 		return null
 		
 	return data
+
+
+func _on_elevator_pressed():
+	Manager.ChangeScene("Elevator")
+
+
+func _on_next_level_pressed():
+	Manager.ChangeScene(str(int(Level) + 1))

@@ -28,7 +28,7 @@ func MovePrinter(Cell,Direction):
 		MoveChair(MoveTo,Direction)
 	Printer = get_used_cells_by_item(0)
 	if Printer == Tiles.get_used_cells_by_item(1):
-		print("yay")
+		get_parent().FinishPuzzle()
 
 func MoveChair(Cell,Direction):
 	var MoveTo = Cell + Directions[Direction]

@@ -64,10 +64,10 @@ projection = 1
 size = 10.0
 
 [node name="TempLight" type="AreaLight3D" parent="." unique_id=1115278092]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 28.747068)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 25.323807)
 light_energy = 4.0
 area_range = 50.0
-area_attenuation = -0.1
+area_attenuation = 0.0
 area_size = Vector2(50, 50)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2114735953]
@@ -131,7 +131,7 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Next level"
 
-[node name="Button" type="Button" parent="CanvasLayer/Panel" unique_id=1067699926]
+[node name="Main menu" type="Button" parent="CanvasLayer/Panel" unique_id=1067699926]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -147,3 +147,5 @@ grow_vertical = 2
 text = "Main Menu"
 
 [connection signal="pressed" from="CanvasLayer/HintButton" to="." method="_on_hint_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Elevator" to="." method="_on_elevator_pressed"]
+[connection signal="pressed" from="CanvasLayer/Panel/Next level" to="." method="_on_next_level_pressed"]
