@@ -1,0 +1,8 @@
+[gd_resource type="PlaneMesh" format=3 uid="uid://dgeex7y546ocx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x2ijb"]
+albedo_color = Color(3.1044335e-06, 0.5831039, 0.1986959, 1)
+
+[resource]
+material = SubResource("StandardMaterial3D_x2ijb")
+size = Vector2(1.5, 1.5)
