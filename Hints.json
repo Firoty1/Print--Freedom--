@@ -4,5 +4,27 @@
 	"1":
 	"Get to the green tile to win",
 	"2":
-		"Chairs can be pushed"
+		"Blue boxes can be pushed",
+	"3":
+		"You can push blue boxes over the green tile",
+	"4":
+		"Zigzag",
+	"5":
+		"Take the scenic route",
+	"6":
+		"Try going down",
+	"7":
+		"Start by going right",
+	"8":
+		"Try putting a blue box on the green tile temporarily",
+	"9":
+		"You only need to move the L of blue boxes in the center",
+	"10":
+		"Try from the side",
+	"11":
+		"Push it up then reverse",
+	"12":
+		"Remember level 8? Try temporarily blocking the green tile again",
+	"CEOffice":
+		"It's a straight line why are you clicking the hint button just press W"
 }

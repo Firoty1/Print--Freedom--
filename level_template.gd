@@ -13,7 +13,8 @@ func _process(_delta):
 		get_tree().reload_current_scene()
 
 func FinishPuzzle():
-	$CanvasLayer/Panel.visible = true
+		$CanvasLayer/Panel/Label.text = "Level " + Level + " completed!"
+		$CanvasLayer/Panel.visible = true
 
 func _on_hint_button_pressed():
 	$CanvasLayer/HintText.text = Hints[Level]
@@ -45,4 +46,11 @@ func _on_elevator_pressed():
 
 
 func _on_next_level_pressed():
-	Manager.ChangeScene(str(int(Level) + 1))
+	if Level == "CEOffice":
+		Manager.ChangeScene("End")
+	else:
+		Manager.ChangeScene(str(int(Level) + 1))
+
+
+func _on_main_menu_pressed():
+	pass # Replace with function body.

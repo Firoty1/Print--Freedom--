@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Print(\"Freedom\")"
-run/main_scene="uid://bi4i1vnksavca"
+run/main_scene="uid://le5lt6rkgc6r"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
