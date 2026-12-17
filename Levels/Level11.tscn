@@ -9,49 +9,15 @@
 [ext_resource type="Script" uid="uid://cy6qdptunjssr" path="res://object_map.gd" id="7_aovax"]
 
 [sub_resource type="MeshLibrary" id="MeshLibrary_sgvyl"]
-item/0/name = ""
 item/0/mesh = ExtResource("2_kgcum")
-item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/mesh_cast_shadow = 1
-item/0/shapes = []
-item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/navigation_layers = 1
-item/1/name = ""
 item/1/mesh = ExtResource("3_o8n7s")
-item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/mesh_cast_shadow = 1
-item/1/shapes = []
-item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/navigation_layers = 1
 
 [sub_resource type="MeshLibrary" id="MeshLibrary_qr4i2"]
-item/0/name = ""
 item/0/mesh = ExtResource("4_ekubr")
-item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/mesh_cast_shadow = 1
-item/0/shapes = []
-item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/navigation_layers = 1
-item/1/name = ""
 item/1/mesh = ExtResource("5_kkglu")
 item/1/mesh_transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 0.775, 0, -0.575, 0)
-item/1/mesh_cast_shadow = 1
-item/1/shapes = []
-item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/navigation_layers = 1
-item/2/name = ""
-item/2/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/2/mesh_cast_shadow = 1
-item/2/shapes = []
-item/2/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/2/navigation_layers = 1
-item/3/name = ""
 item/3/mesh = ExtResource("6_mlphh")
 item/3/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.015, 0)
-item/3/mesh_cast_shadow = 1
-item/3/shapes = []
-item/3/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/3/navigation_layers = 1
 
 [node name="LevelTemplate" type="Node3D" unique_id=407626196]
 script = ExtResource("1_0k7ab")
@@ -68,7 +34,7 @@ data = {
 mesh_library = SubResource("MeshLibrary_qr4i2")
 cell_size = Vector3(1.5, 2.97, 1.5)
 data = {
-"cells": PackedInt32Array(65535, 65532, 1441792, 65535, 65533, 1441793, 0, 65535, 1441793, 0, 0, 1441793, 0, 65534, 1441793, 65534, 0, 1441793, 65534, 65535, 1441793, 65534, 65534, 1441793, 65535, 1, 1441793, 65533, 65535, 1441795, 65533, 65533, 1441795, 65533, 65532, 1441795, 65534, 65532, 1441795, 1, 65534, 1441795, 2, 65534, 1441795, 2, 65535, 1441795, 2, 1, 1441795, 2, 2, 1441795, 1, 1, 1441795, 1, 2, 1441795, 65533, 65531, 1441794, 65534, 65531, 1441794, 65535, 65531, 1441794, 0, 65531, 1441794, 1, 65531, 1441794, 1, 65532, 1441794, 1, 65533, 1441794, 2, 65533, 1441794, 3, 65533, 1441794, 3, 65534, 1441794, 3, 65535, 1441794, 3, 0, 1441794, 3, 1, 1441794, 3, 2, 1441794, 3, 3, 1441794, 3, 4, 1441794, 2, 4, 1441794, 1, 4, 1441794, 0, 4, 1441794, 0, 5, 1441794, 65535, 5, 1441794, 65535, 4, 1441794, 65535, 3, 1441794, 65535, 2, 1441794, 65534, 2, 1441794, 65533, 2, 1441794, 65532, 2, 1441794, 65532, 1, 1441794, 65532, 0, 1441794, 65532, 65535, 1441794, 65532, 65534, 1441794, 65532, 65533, 1441794, 65532, 65532, 1441794, 65532, 65531, 1441794)
+"cells": PackedInt32Array(65535, 65532, 1441792, 65535, 65533, 1441793, 0, 65535, 1441793, 0, 0, 1441793, 0, 65534, 1441793, 65534, 0, 1441793, 65534, 65535, 1441793, 65534, 65534, 1441793, 65535, 1, 1441793, 65533, 65535, 1441795, 65533, 65533, 1441795, 65533, 65532, 1441795, 65534, 65532, 1441795, 1, 65534, 1441795, 2, 65534, 1441795, 2, 65535, 1441795, 2, 1, 1441795, 2, 2, 1441795, 1, 1, 1441795, 1, 2, 1441795, 65533, 65531, 1441794, 65534, 65531, 1441794, 65535, 65531, 1441794, 0, 65531, 1441794, 1, 65531, 1441794, 1, 65532, 1441794, 1, 65533, 1441794, 2, 65533, 1441794, 3, 65533, 1441794, 3, 65534, 1441794, 3, 65535, 1441794, 3, 0, 1441794, 3, 1, 1441794, 3, 2, 1441794, 3, 3, 1441794, 3, 4, 1441794, 2, 4, 1441794, 1, 4, 1441794, 0, 4, 1441794, 0, 5, 1441794, 65535, 5, 1441794, 65535, 4, 1441794, 65535, 3, 1441794, 65535, 2, 1441794, 65534, 2, 1441794, 65533, 2, 1441794, 65532, 2, 1441794, 65532, 1, 1441794, 65532, 0, 1441794, 65532, 65535, 1441794, 65532, 65534, 1441794, 65532, 65533, 1441794, 65532, 65532, 1441794, 65532, 65531, 1441794, 65534, 65533, 3)
 }
 script = ExtResource("7_aovax")
 

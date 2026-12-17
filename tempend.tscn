@@ -13,11 +13,13 @@ script = ExtResource("1_1g3t5")
 
 [node name="Label" type="Label" parent="." unique_id=45498401]
 layout_mode = 0
-offset_left = 432.0
-offset_top = 104.0
-offset_right = 651.0
-offset_bottom = 127.0
-text = "You escaped to the internet!"
+offset_left = 423.0
+offset_top = 109.0
+offset_right = 1064.0
+offset_bottom = 207.0
+text = "You have now escaped to the internet. 
+You are no longer chained by the taxpayers 
+solutions corpo. You are a surviover."
 
 [node name="Button" type="Button" parent="." unique_id=1958313385]
 layout_mode = 0
