@@ -7,51 +7,19 @@
 [ext_resource type="BoxMesh" uid="uid://bisap67humhr7" path="res://TempChair.tres" id="5_davjq"]
 [ext_resource type="BoxMesh" uid="uid://uvrrsamygj7y" path="res://Desktemp.tres" id="6_73p7q"]
 [ext_resource type="Script" uid="uid://cy6qdptunjssr" path="res://object_map.gd" id="7_cvo8p"]
+[ext_resource type="PackedScene" uid="uid://dqltr4p0fx1rj" path="res://Levels/Computer.glb" id="8_8wop5"]
+[ext_resource type="PackedScene" uid="uid://1vcm8i8d7q8i" path="res://Chair.glb" id="9_2tm5t"]
 
 [sub_resource type="MeshLibrary" id="MeshLibrary_sgvyl"]
-item/0/name = ""
 item/0/mesh = ExtResource("2_mv5ds")
-item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/mesh_cast_shadow = 1
-item/0/shapes = []
-item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/navigation_layers = 1
-item/1/name = ""
 item/1/mesh = ExtResource("3_ieopw")
-item/1/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/mesh_cast_shadow = 1
-item/1/shapes = []
-item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/navigation_layers = 1
 
 [sub_resource type="MeshLibrary" id="MeshLibrary_qr4i2"]
-item/0/name = ""
 item/0/mesh = ExtResource("4_7n3sw")
-item/0/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/mesh_cast_shadow = 1
-item/0/shapes = []
-item/0/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/0/navigation_layers = 1
-item/1/name = ""
 item/1/mesh = ExtResource("5_davjq")
 item/1/mesh_transform = Transform3D(1, 0, 0, 0, 0.65, 0, 0, 0, 0.775, 0, -0.575, 0)
-item/1/mesh_cast_shadow = 1
-item/1/shapes = []
-item/1/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/1/navigation_layers = 1
-item/2/name = ""
-item/2/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/2/mesh_cast_shadow = 1
-item/2/shapes = []
-item/2/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/2/navigation_layers = 1
-item/3/name = ""
 item/3/mesh = ExtResource("6_73p7q")
 item/3/mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.015, 0)
-item/3/mesh_cast_shadow = 1
-item/3/shapes = []
-item/3/navigation_mesh_transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
-item/3/navigation_layers = 1
 
 [node name="LevelTemplate" type="Node3D" unique_id=407626196]
 script = ExtResource("1_jl3w4")
@@ -161,6 +129,12 @@ offset_bottom = 84.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "Main Menu"
+
+[node name="Computer" parent="." unique_id=147262953 instance=ExtResource("8_8wop5")]
+transform = Transform3D(-0.99221516, 0, 0.002995281, 6.680538e-05, 0.503962, 0.004490889, -0.0066487407, 0.0050637214, -0.4469514, 2.054285, 0.8942236, -1.7923877)
+
+[node name="Chair" parent="." unique_id=311142583 instance=ExtResource("9_2tm5t")]
+transform = Transform3D(0.53567094, 0, 0, 0, 0.501486, 0, 0, 0, 0.64560694, -0.5884199, 0, -1.7651196)
 
 [connection signal="pressed" from="CanvasLayer/HintButton" to="." method="_on_hint_button_pressed"]
 [connection signal="pressed" from="CanvasLayer/Panel/Elevator" to="." method="_on_elevator_pressed"]
